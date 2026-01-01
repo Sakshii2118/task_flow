@@ -1,0 +1,25 @@
+
+> backend@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.11[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+[dotenv@17.2.3] injecting env (4) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+🚀 Server running on port 5000 in development mode
+✅ MongoDB Connected Successfully
+2026-01-01T08:21:05.250Z - GET /api/auth/me
+2026-01-01T08:21:05.291Z - GET /api/auth/me
+2026-01-01T08:21:05.328Z - GET /api/tasks
+2026-01-01T08:21:05.350Z - GET /api/tasks
+2026-01-01T08:23:24.419Z - GET /api/health
+2026-01-01T08:24:13.732Z - POST /api/auth/register
+2026-01-01T08:25:01.797Z - POST /api/auth/login
+2026-01-01T08:28:14.315Z - GET /api/auth/me
+2026-01-01T08:34:55.747Z - GET /api/tasks
+2026-01-01T08:36:52.295Z - GET /api/tasks
+2026-01-01T08:37:49.892Z - GET /api/tasks
+Terminate batch job (Y/N)? 
+^C

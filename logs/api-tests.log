@@ -1,0 +1,25 @@
+{"success":true,"message":"Server is running","timestamp":"2026-01-01T08:23:24.419Z"} 
+============================================ 
+ 
+{"success":true,"message":"User registered successfully","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU2MmYyZDRlZmRkZDY2OTcxMjI0MGIiLCJpYXQiOjE3NjcyNTU4NTQsImV4cCI6MTc2Nzg2MDY1NH0.i_CbhZ5T9ZA1l6tN-xDNfqPmng0-hDG-Yd1o6nLdjUI","user":{"id":"69562f2d4efddd669712240b","name":"Test User","email":"test@example.com","bio":"","avatar":""}} 
+============================================ 
+ 
+{"success":true,"message":"Login successful","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU2MmYyZDRlZmRkZDY2OTcxMjI0MGIiLCJpYXQiOjE3NjcyNTU5MDIsImV4cCI6MTc2Nzg2MDcwMn0.SsIsArAXqBSGA0f8V04LASQlzLjO-7pLiPFGxISH62o","user":{"id":"69562f2d4efddd669712240b","name":"Test User","email":"test@example.com","bio":"","avatar":""}} 
+============================================ 
+ 
+{"success":true,"user":{"_id":"69562f2d4efddd669712240b","name":"Test User","email":"test@example.com","bio":"","avatar":"","createdAt":"2026-01-01T08:24:13.754Z","updatedAt":"2026-01-01T08:24:13.754Z","__v":0}} 
+============================================ 
+ 
+  -X POST http://localhost:5000/api/tasks -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU2MmYyZDRlZmRkZDY2OTcxMjI0MGIiLCJpYXQiOjE3NjcyNTU5MDIsImV4cCI6MTc2Nzg2MDcwMn0.SsIsArAXqBSGA0f8V04LASQlzLjO-7pLiPFGxISH62o" -d "{\"title\":\"Complete documentation\",\"description\":\"Write comprehensive docs\",\"status\":\"pending\",\"priority\":\"high\",\"dueDate\":\"2025-01-15\"}" 
+ 
+============================================ 
+ 
+{"success":true,"count":0,"tasks":[]} 
+============================================ 
+ 
+{"success":true,"count":0,"tasks":[]} 
+============================================ 
+ 
+{"success":true,"count":0,"tasks":[]} 
+============================================ 
+ 
